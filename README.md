@@ -1,5 +1,20 @@
 ## webpack-base-project
 
+> [!WARNING]
+> **This project is no longer maintained.** It is kept as a reference for webpack configuration only.
+>
+> Why:
+>
+> 1. **Vite is mature.** It is production-ready, and most of the tooling this project wires up by hand (Babel, loaders, PostCSS, minification) is built in. Using Vite for dev and webpack for builds is no longer necessary.
+> 2. **The "whole toolchain as one dependency" pattern of [brick-cli](./package/README.md) relies on dependency hoisting**, which pnpm (strict mode) and Yarn Berry (PnP) don't do. The community has moved away from this pattern too (create-react-app is deprecated, Vue CLI is in maintenance mode).
+> 3. **Keeping many similar projects up to date no longer needs a shared base project.** Automated update PRs (e.g. Renovate), shared config packages (e.g. @antfu/eslint-config) and monorepo version catalogs (e.g. pnpm catalogs) cover it.
+>
+> Alternatives:
+>
+> - Scaffolding: [create-vite](https://vite.dev/guide/), [create-vue](https://github.com/vuejs/create-vue); [Rsbuild](https://rsbuild.dev/) if you still need the webpack ecosystem.
+> - Shared configs: publish your own ESLint config (flat config), `tsconfig` base (`extends`) and Vite preset packages.
+> - Dependency updates across projects: [Renovate](https://docs.renovatebot.com/) (with a shared preset) or Dependabot; [pnpm catalogs](https://pnpm.io/catalogs) for a monorepo.
+
 ● Web-front base project containing whole dependencies and configs for environments of dev, site and prod.
 
 ● Each git branch maintains the project with corresponding framework.
