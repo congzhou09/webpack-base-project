@@ -1,5 +1,7 @@
 ## brick-cli-vue
 
+> ⚠️ **The brick-cli-XX packages are no longer maintained.** They rely on dependency hoisting, which pnpm (strict mode) and Yarn Berry (PnP) don't do, and the toolchain they wrap is outdated. See the [notice in webpack-base-project](https://github.com/congzhou09/webpack-base-project#webpack-base-project) for the reasons and alternatives.
+
 [![npm version](https://badge.fury.io/js/brick-cli-vue.svg)](https://badge.fury.io/js/brick-cli-vue)
 
 ♂ brick-cli-XX is a serie of packages used to organize web-front projects using templates in [webpack-vue-project](https://github.com/congzhou09/webpack-vue-project), alonging with cli commands.
